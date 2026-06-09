@@ -1,0 +1,8 @@
+# Core dependencies
+opencv-python>=4.8.0
+ultralytics>=8.0.0
+numpy>=1.24.0
+PyYAML>=6.0
+
+# Optional: GPU acceleration (uncomment if using CUDA)
+# torch>=2.0.0

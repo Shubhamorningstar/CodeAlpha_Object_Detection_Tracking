@@ -1,0 +1,105 @@
+2026-06-09 15:24:19 | INFO     | object_detection.app | ==============================================================
+2026-06-09 15:24:19 | INFO     | object_detection.app |   Real-Time Object Detection and Tracking System  v1.0.0
+2026-06-09 15:24:19 | INFO     | object_detection.app | ==============================================================
+2026-06-09 15:24:19 | INFO     | object_detection.detector | Loading YOLOv8 model 'yolov8n.pt' on device 'mps'
+2026-06-09 15:24:19 | INFO     | object_detection.detector | Model loaded successfully (inference_size=640)
+2026-06-09 15:24:19 | INFO     | object_detection.camera | Opening webcam at index 0
+2026-06-09 15:24:20 | INFO     | object_detection.camera | Webcam resolution: 1280x720
+2026-06-09 15:24:20 | INFO     | object_detection.camera | Webcam ready
+2026-06-09 15:24:21 | INFO     | object_detection.app | Pipeline running — press Q or ESC to quit
+2026-06-09 15:24:43 | INFO     | object_detection.app | Quit key pressed — shutting down
+2026-06-09 15:24:43 | INFO     | object_detection.camera | Webcam released
+2026-06-09 15:24:43 | INFO     | object_detection.app | Resources released — goodbye!
+2026-06-09 15:24:54 | DEBUG    | object_detection | Logger initialized at 2026-06-09T15:24:54.040249
+2026-06-09 15:24:54 | INFO     | object_detection.app | ==============================================================
+2026-06-09 15:24:54 | INFO     | object_detection.app |   Real-Time Object Detection and Tracking System  v1.0.0
+2026-06-09 15:24:54 | INFO     | object_detection.app | ==============================================================
+2026-06-09 15:24:54 | INFO     | object_detection.detector | Loading YOLOv8 model 'yolov8n.pt' on device 'mps'
+2026-06-09 15:24:54 | INFO     | object_detection.detector | Model loaded successfully (inference_size=640)
+2026-06-09 15:24:54 | DEBUG    | object_detection.tracker | Tracker initialized (iou_threshold=0.30, max_disappeared=30)
+2026-06-09 15:24:54 | INFO     | object_detection.camera | Opening webcam at index 0
+2026-06-09 15:24:55 | INFO     | object_detection.camera | Webcam resolution: 1280x720
+2026-06-09 15:24:55 | INFO     | object_detection.camera | Webcam ready
+2026-06-09 15:24:55 | DEBUG    | object_detection.visualizer | Display window created: 'Real-Time Object Detection & Tracking'
+2026-06-09 15:24:55 | INFO     | object_detection.app | Pipeline running — press Q or ESC to quit
+2026-06-09 15:24:56 | DEBUG    | object_detection.tracker | New track registered: ID=1 (person)
+2026-06-09 15:25:03 | DEBUG    | object_detection.tracker | New track registered: ID=2 (person)
+2026-06-09 15:25:04 | DEBUG    | object_detection.tracker | New track registered: ID=3 (bottle)
+2026-06-09 15:25:04 | DEBUG    | object_detection.tracker | New track registered: ID=4 (bed)
+2026-06-09 15:25:05 | DEBUG    | object_detection.tracker | New track registered: ID=5 (chair)
+2026-06-09 15:25:06 | DEBUG    | object_detection.tracker | New track registered: ID=6 (bowl)
+2026-06-09 15:25:06 | DEBUG    | object_detection.tracker | New track registered: ID=7 (bed)
+2026-06-09 15:25:06 | DEBUG    | object_detection.tracker | Track pruned: ID=2
+2026-06-09 15:25:07 | DEBUG    | object_detection.tracker | Track pruned: ID=3
+2026-06-09 15:25:07 | DEBUG    | object_detection.tracker | Track pruned: ID=5
+2026-06-09 15:25:08 | DEBUG    | object_detection.tracker | Track pruned: ID=6
+2026-06-09 15:25:08 | DEBUG    | object_detection.tracker | Track pruned: ID=7
+2026-06-09 15:25:09 | DEBUG    | object_detection.tracker | Track pruned: ID=4
+2026-06-09 15:25:12 | DEBUG    | object_detection.tracker | New track registered: ID=8 (person)
+2026-06-09 15:25:12 | DEBUG    | object_detection.tracker | Track pruned: ID=1
+2026-06-09 15:25:12 | DEBUG    | object_detection.tracker | New track registered: ID=9 (person)
+2026-06-09 15:25:13 | DEBUG    | object_detection.tracker | New track registered: ID=10 (person)
+2026-06-09 15:25:14 | DEBUG    | object_detection.tracker | Track pruned: ID=8
+2026-06-09 15:25:14 | DEBUG    | object_detection.tracker | New track registered: ID=11 (refrigerator)
+2026-06-09 15:25:17 | DEBUG    | object_detection.tracker | New track registered: ID=12 (person)
+2026-06-09 15:25:18 | DEBUG    | object_detection.tracker | Track pruned: ID=9
+2026-06-09 15:25:18 | DEBUG    | object_detection.tracker | New track registered: ID=13 (person)
+2026-06-09 15:25:20 | DEBUG    | object_detection.tracker | New track registered: ID=14 (suitcase)
+2026-06-09 15:25:20 | DEBUG    | object_detection.tracker | Track pruned: ID=12
+2026-06-09 15:25:20 | DEBUG    | object_detection.tracker | Track pruned: ID=13
+2026-06-09 15:25:21 | DEBUG    | object_detection.tracker | Track pruned: ID=10
+2026-06-09 15:25:22 | DEBUG    | object_detection.tracker | Track pruned: ID=14
+2026-06-09 15:25:22 | DEBUG    | object_detection.tracker | New track registered: ID=15 (cell phone)
+2026-06-09 15:25:23 | DEBUG    | object_detection.tracker | New track registered: ID=16 (person)
+2026-06-09 15:25:23 | DEBUG    | object_detection.tracker | New track registered: ID=17 (person)
+2026-06-09 15:25:24 | DEBUG    | object_detection.tracker | Track pruned: ID=15
+2026-06-09 15:25:29 | DEBUG    | object_detection.tracker | New track registered: ID=18 (person)
+2026-06-09 15:25:30 | DEBUG    | object_detection.tracker | Track pruned: ID=17
+2026-06-09 15:25:32 | DEBUG    | object_detection.tracker | Track pruned: ID=18
+2026-06-09 15:25:33 | DEBUG    | object_detection.tracker | New track registered: ID=19 (suitcase)
+2026-06-09 15:25:36 | DEBUG    | object_detection.tracker | Track pruned: ID=11
+2026-06-09 15:25:36 | DEBUG    | object_detection.tracker | New track registered: ID=20 (person)
+2026-06-09 15:25:36 | DEBUG    | object_detection.tracker | New track registered: ID=21 (remote)
+2026-06-09 15:25:38 | DEBUG    | object_detection.tracker | Track pruned: ID=20
+2026-06-09 15:25:39 | DEBUG    | object_detection.tracker | Track pruned: ID=19
+2026-06-09 15:25:43 | DEBUG    | object_detection.tracker | New track registered: ID=22 (person)
+2026-06-09 15:25:46 | DEBUG    | object_detection.tracker | Track pruned: ID=22
+2026-06-09 15:25:46 | DEBUG    | object_detection.tracker | New track registered: ID=23 (keyboard)
+2026-06-09 15:25:46 | DEBUG    | object_detection.tracker | New track registered: ID=24 (suitcase)
+2026-06-09 15:25:47 | DEBUG    | object_detection.tracker | New track registered: ID=25 (person)
+2026-06-09 15:25:48 | DEBUG    | object_detection.tracker | Track pruned: ID=21
+2026-06-09 15:25:48 | DEBUG    | object_detection.tracker | New track registered: ID=26 (remote)
+2026-06-09 15:25:48 | DEBUG    | object_detection.tracker | New track registered: ID=27 (cell phone)
+2026-06-09 15:25:49 | DEBUG    | object_detection.tracker | Track pruned: ID=24
+2026-06-09 15:25:50 | DEBUG    | object_detection.tracker | New track registered: ID=28 (toothbrush)
+2026-06-09 15:25:50 | DEBUG    | object_detection.tracker | Track pruned: ID=25
+2026-06-09 15:25:50 | DEBUG    | object_detection.tracker | Track pruned: ID=23
+2026-06-09 15:25:51 | DEBUG    | object_detection.tracker | New track registered: ID=29 (remote)
+2026-06-09 15:25:51 | DEBUG    | object_detection.tracker | Track pruned: ID=27
+2026-06-09 15:25:51 | DEBUG    | object_detection.tracker | Track pruned: ID=26
+2026-06-09 15:25:53 | DEBUG    | object_detection.tracker | New track registered: ID=30 (person)
+2026-06-09 15:25:53 | DEBUG    | object_detection.tracker | Track pruned: ID=29
+2026-06-09 15:25:53 | DEBUG    | object_detection.tracker | New track registered: ID=31 (keyboard)
+2026-06-09 15:25:55 | DEBUG    | object_detection.tracker | Track pruned: ID=28
+2026-06-09 15:25:56 | DEBUG    | object_detection.tracker | New track registered: ID=32 (cell phone)
+2026-06-09 15:25:56 | DEBUG    | object_detection.tracker | Track pruned: ID=16
+2026-06-09 15:25:57 | DEBUG    | object_detection.tracker | Track pruned: ID=31
+2026-06-09 15:25:57 | DEBUG    | object_detection.tracker | New track registered: ID=33 (keyboard)
+2026-06-09 15:25:57 | DEBUG    | object_detection.tracker | New track registered: ID=34 (person)
+2026-06-09 15:25:58 | DEBUG    | object_detection.tracker | New track registered: ID=35 (person)
+2026-06-09 15:25:59 | DEBUG    | object_detection.tracker | Track pruned: ID=32
+2026-06-09 15:25:59 | DEBUG    | object_detection.tracker | Track pruned: ID=33
+2026-06-09 15:26:01 | DEBUG    | object_detection.tracker | Track pruned: ID=35
+2026-06-09 15:26:01 | DEBUG    | object_detection.tracker | Track pruned: ID=34
+2026-06-09 15:26:01 | DEBUG    | object_detection.tracker | New track registered: ID=36 (person)
+2026-06-09 15:26:06 | DEBUG    | object_detection.tracker | New track registered: ID=37 (person)
+2026-06-09 15:26:09 | DEBUG    | object_detection.tracker | New track registered: ID=38 (person)
+2026-06-09 15:26:09 | DEBUG    | object_detection.tracker | New track registered: ID=39 (toothbrush)
+2026-06-09 15:26:12 | DEBUG    | object_detection.tracker | Track pruned: ID=39
+2026-06-09 15:26:12 | DEBUG    | object_detection.tracker | New track registered: ID=40 (toothbrush)
+2026-06-09 15:26:16 | DEBUG    | object_detection.tracker | New track registered: ID=41 (person)
+2026-06-09 15:26:16 | DEBUG    | object_detection.tracker | Track pruned: ID=40
+2026-06-09 15:26:17 | DEBUG    | object_detection.tracker | New track registered: ID=42 (suitcase)
+2026-06-09 15:26:18 | INFO     | object_detection.app | Quit key pressed — shutting down
+2026-06-09 15:26:18 | INFO     | object_detection.camera | Webcam released
+2026-06-09 15:26:18 | INFO     | object_detection.app | Resources released — goodbye!
